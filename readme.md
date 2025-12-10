@@ -30,8 +30,8 @@ This repository provides a Docker Compose setup for running PostgreSQL 16 with p
 1.  Clone this repository:
 
     ```bash
-    git clone <your-repository-url>
-    cd <your-repository-name>
+    git clone https://github.com/VirenderBhambra/postgres16-and-pgAdmin-docker-configuration-setup.git
+    cd postgres16-and-pgAdmin-docker-configuration-setup
     ```
 
 2.  Create 2 `.env` files in the root directory based on the provided `env.example` (if any), and configure your environment variables.
