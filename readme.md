@@ -19,6 +19,9 @@ This repository provides a Docker Compose setup for running PostgreSQL 16 with p
 - **pgAdmin 4**: Web-based administration tool for PostgreSQL.
 - **Automatic Database Initialization**: Easily initialize your database with SQL scripts on first run.
 - **Database Restoration**: Facilitates restoring databases via pgAdmin.
+<p align="center">
+  <img src="docker-setup.png" alt="Docker Setup Diagram">
+</p>
 
 ## Prerequisites
 
